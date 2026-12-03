@@ -1,0 +1,1230 @@
+/* =========================================================
+   LA GALERÍA · EL DURAZNO
+   Estética editorial de restaurante inspirada en concep4
+   (paleta crema/carbón, títulos condensed, fotos cuadradas)
+   + concep3 (splits 50/50, azul noche profundo, reseñas limpias).
+   ========================================================= */
+
+:root {
+  --cream: #FAF3EA;
+  --cream-card: #F2E9DD;
+  --cream-border: #E4D7C5;
+  --ink: #1C1915;
+  --ink-muted: #5A5349;
+  --dark: #0D0F10;
+  --navy: #12212A;
+  --navy-deep: #0B151B;
+  --accent: #C98A3A;
+  --wa: #25D366;
+  --wa-dark: #1A9E4B;
+
+  --font-display: 'Founders Grotesk', 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --font-condensed: 'Founders Grotesk', 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Founders Grotesk', 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+
+  --max-w: 1180px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--dark);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-weight: 300;
+  line-height: 1.6;
+  text-transform: lowercase;
+  overflow-x: hidden;
+}
+
+.hero-logo-wrap,
+.hero-logo-svg {
+  text-transform: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(var(--max-w), calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+/* =========================================================
+   TRATAMIENTO EDITORIAL DE FOTOS
+   ========================================================= */
+
+.grade-portada {
+  /* Calidez equilibrada, doma los violetas del neón "ABIERTO" y levanta madera */
+  filter: brightness(0.94) contrast(1.08) saturate(0.84);
+}
+
+.grade-warm-balanced {
+  filter: brightness(1.04) contrast(1.07) saturate(0.80) hue-rotate(-3deg);
+}
+
+.grade-night-crisp {
+  filter: brightness(1.06) contrast(1.07) saturate(0.88);
+}
+
+.grade-food-rich {
+  filter: brightness(1.02) contrast(1.09) saturate(0.92);
+}
+
+.grade-bw-film {
+  filter: brightness(1.03) contrast(1.15) saturate(0);
+}
+
+/* =========================================================
+   TIPOGRAFÍA NEO-GROTESK (estilo Founders Grotesk)
+   Pesos 600 para títulos/subtítulos · Peso 300 (finito) para texto gral.
+   ========================================================= */
+
+.display-xl {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.6rem, 5.8vw, 4.7rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.display-lg {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.1rem, 4.1vw, 3.35rem);
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.display-md {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.85rem, 3.1vw, 2.6rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.display-light {
+  color: var(--cream);
+}
+
+.micro-label {
+  display: inline-block;
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.85rem;
+}
+
+.micro-label-light {
+  color: rgba(250, 243, 234, 0.78);
+}
+
+.micro-label-accent {
+  color: #E2B370;
+}
+
+/* =========================================================
+   BOTONES EDITORIALES (rectos, limpios, estilo concep3/concep4)
+   ========================================================= */
+
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: 0.94rem;
+  letter-spacing: 0.01em;
+  text-transform: lowercase;
+  padding: 0.88rem 1.7rem;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  transition: background-color 0.22s var(--ease), color 0.22s var(--ease), border-color 0.22s var(--ease), transform 0.22s var(--ease);
+  cursor: pointer;
+}
+
+.btn-editorial:hover {
+  transform: translateY(-1px);
+}
+
+.btn-editorial-cream {
+  background-color: var(--cream);
+  color: var(--ink);
+  border-color: var(--cream);
+}
+
+.btn-editorial-cream:hover {
+  background-color: #ffffff;
+}
+
+.btn-editorial-dark {
+  background-color: var(--navy);
+  color: var(--cream);
+  border-color: var(--navy);
+}
+
+.btn-editorial-dark:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-editorial-ghost {
+  background-color: transparent;
+  color: var(--cream);
+  border-color: rgba(250, 243, 234, 0.45);
+}
+
+.btn-editorial-ghost:hover {
+  background-color: rgba(250, 243, 234, 0.12);
+  border-color: var(--cream);
+}
+
+.btn-editorial-wa {
+  background-color: var(--wa);
+  color: #07190D;
+  border-color: var(--wa);
+}
+
+.btn-editorial-wa:hover {
+  background-color: #2BE06E;
+}
+
+/* =========================================================
+   TOPBAR MINIMALISTA (concep4)
+   ========================================================= */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1.2rem 2.2rem;
+  transition: background-color 0.28s ease, padding 0.28s ease, border-color 0.28s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.topbar.scrolled {
+  background-color: rgba(13, 15, 16, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0.85rem 2.2rem;
+  border-bottom-color: rgba(250, 243, 234, 0.1);
+}
+
+.topbar-inner {
+  max-width: 1320px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar-brand {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+}
+
+.topbar-brand span {
+  font-size: 0.65em;
+  vertical-align: super;
+  margin-left: 2px;
+  opacity: 0.7;
+}
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.topbar-nav a {
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+  color: rgba(250, 243, 234, 0.84);
+  transition: color 0.2s ease;
+}
+
+.topbar-nav a:hover {
+  color: #ffffff;
+}
+
+.topbar-cta {
+  padding: 0.45rem 0.95rem;
+  border: 1px solid rgba(250, 243, 234, 0.5);
+  color: var(--cream) !important;
+}
+
+.topbar-cta:hover {
+  background-color: var(--cream);
+  color: var(--ink) !important;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid rgba(250, 243, 234, 0.35);
+  width: 42px;
+  height: 36px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 20px;
+  height: 1.5px;
+  background-color: var(--cream);
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  background-color: var(--navy-deep);
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.mobile-drawer.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mobile-nav a {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  letter-spacing: 0.04em;
+  color: var(--cream);
+}
+
+.mobile-nav .btn-editorial {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+}
+
+/* =========================================================
+   PORTADA / HERO (PORTADA.jpg + SVG de foto.jpg)
+   ========================================================= */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  background-color: var(--dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7rem 1.5rem 4rem;
+  overflow: hidden;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Enfoca la galería iluminada y mesas cálidas, dejando el cielo oscuro arriba para el logo */
+  object-position: center 74%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(11, 13, 15, 0.88) 0%,
+      rgba(11, 13, 15, 0.56) 36%,
+      rgba(11, 13, 15, 0.62) 72%,
+      rgba(11, 13, 15, 0.90) 100%
+    );
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(980px, 100%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-kicker {
+  font-family: var(--font-condensed);
+  font-weight: 400;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: rgba(250, 243, 234, 0.78);
+  margin-bottom: 1.6rem;
+}
+
+.hero-logo-wrap {
+  width: min(760px, 94%);
+  margin-bottom: 1.5rem;
+}
+
+.hero-logo-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-sub {
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: clamp(0.84rem, 1.45vw, 1.02rem);
+  letter-spacing: 0.16em;
+  color: rgba(250, 243, 234, 0.9);
+  margin-bottom: 2.2rem;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-bottom: 2.4rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-condensed);
+  font-weight: 300;
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+  color: rgba(250, 243, 234, 0.74);
+}
+
+/* =========================================================
+   BANDA CREMA EDITORIAL (exacta a concep4)
+   ========================================================= */
+
+.cream-band {
+  background-color: var(--cream);
+  color: var(--ink);
+  padding: 6.5rem 0;
+}
+
+.editorial-center-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3.5rem;
+}
+
+.condensed-sub {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1.05rem;
+  letter-spacing: -0.005em;
+  color: var(--ink-muted);
+  margin-top: 1.25rem;
+  line-height: 1.65;
+}
+
+/* Tira de 3 fotos cuadradas sin bordes redondeados (concep4) */
+.trio-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 6rem;
+}
+
+.trio-item {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #1A1714;
+}
+
+.trio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: transform 0.6s var(--ease);
+}
+
+.trio-item img.focal-bottom {
+  object-position: center 88%;
+}
+
+.trio-item img.focal-mid {
+  object-position: center 58%;
+}
+
+.trio-item img.focal-top {
+  object-position: center 22%;
+}
+
+.trio-item:hover img {
+  transform: scale(1.04);
+}
+
+/* Bloque asimétrico "NUESTRA PROPUESTA" (exacto a VENUE OPTIONS de concep4) */
+.options-layout {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.options-note {
+  margin: 1.25rem 0 1.85rem;
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+  max-width: 300px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem;
+}
+
+.option-card {
+  background-color: var(--cream-card);
+  border: 1px solid var(--cream-border);
+  padding: 1.85rem 1.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.option-card:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.option-card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.22rem;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.option-card p {
+  font-weight: 300;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* =========================================================
+   SPLITS 50/50 EDITORIALES (estilo concep3)
+   ========================================================= */
+
+.split-band {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 540px;
+}
+
+.split-media {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--dark);
+}
+
+.split-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.split-content {
+  display: flex;
+  align-items: center;
+  padding: 4.5rem clamp(2rem, 6vw, 5.5rem);
+}
+
+.split-cream {
+  background-color: var(--cream-card);
+  color: var(--ink);
+}
+
+.split-navy {
+  background-color: var(--navy);
+  color: var(--cream);
+}
+
+.split-inner {
+  max-width: 480px;
+}
+
+.split-inner p {
+  margin-top: 1.15rem;
+  font-size: 0.98rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+.split-inner .btn-editorial {
+  margin-top: 2rem;
+}
+
+.detail-list {
+  list-style: none;
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.detail-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(250, 243, 234, 0.12);
+}
+
+.detail-list span {
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  color: #E2B370;
+}
+
+.detail-list strong {
+  font-weight: 300;
+  font-size: 0.98rem;
+  color: var(--cream);
+}
+
+.detail-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.split-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.85rem;
+}
+
+.split-actions .btn-editorial {
+  margin-top: 0;
+}
+
+/* =========================================================
+   INTERLUDIO FULL-BLEED (equipo — estilo banner concep3)
+   ========================================================= */
+
+.interlude-band {
+  position: relative;
+  min-height: 520px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background-color: var(--dark);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.interlude-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.interlude-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 15, 18, 0.62) 0%,
+    rgba(11, 15, 18, 0.54) 50%,
+    rgba(11, 15, 18, 0.78) 100%
+  );
+}
+
+.interlude-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.interlude-content p {
+  margin-top: 1rem;
+  color: rgba(250, 243, 234, 0.88);
+  font-size: 1.05rem;
+}
+
+/* =========================================================
+   GALERÍA EDITORIAL
+   ========================================================= */
+
+.gallery-band {
+  padding: 6rem 0;
+}
+
+.gallery-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+  flex-wrap: wrap;
+}
+
+.gallery-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.gal-arrow {
+  width: 48px;
+  height: 48px;
+  border: 1.5px solid var(--ink);
+  background-color: transparent;
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.gal-arrow svg {
+  width: 22px;
+  height: 22px;
+}
+
+.gal-arrow:hover:not(:disabled) {
+  background-color: var(--ink);
+  color: var(--cream);
+}
+
+.gal-arrow:disabled {
+  opacity: 0.28;
+  cursor: default;
+}
+
+.editorial-gallery {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.editorial-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.gal-tile {
+  flex: 0 0 calc((100% - 2rem) / 3);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  background-color: #1A1714;
+  cursor: pointer;
+  scroll-snap-align: start;
+}
+
+.gal-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease);
+}
+
+.gal-tile:hover img {
+  transform: scale(1.045);
+}
+
+/* =========================================================
+   RESEÑAS EDITORIALES (estilo banda crema concep3)
+   ========================================================= */
+
+.reviews-band {
+  background-color: var(--cream-card);
+  border-top: 1px solid var(--cream-border);
+  padding: 5.5rem 0;
+}
+
+.reviews-top {
+  margin-bottom: 2.75rem;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.review-col {
+  border-top: 2px solid var(--ink);
+  padding-top: 1.5rem;
+}
+
+.review-stars {
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  font-size: 0.95rem;
+  margin-bottom: 0.7rem;
+}
+
+.review-author {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.review-kicker {
+  font-weight: 300;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.review-quote {
+  font-style: italic;
+  font-weight: 300;
+  font-size: 0.98rem;
+  color: #36312B;
+  line-height: 1.68;
+}
+
+/* =========================================================
+   FOOTER ARQUITECTÓNICO (concep3)
+   ========================================================= */
+
+.site-footer {
+  background-color: var(--navy-deep);
+  color: var(--cream);
+  padding: 4.5rem 0 2.5rem;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(250, 243, 234, 0.12);
+}
+
+.footer-wordmark {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.85rem;
+}
+
+.footer-wordmark span {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  letter-spacing: 0.16em;
+  color: #E2B370;
+  margin-left: 0.45rem;
+}
+
+.footer-brand-col p {
+  font-size: 0.92rem;
+  color: rgba(250, 243, 234, 0.72);
+  line-height: 1.65;
+}
+
+.footer-social-col {
+  flex: 1 1 520px;
+  max-width: 640px;
+}
+
+.footer-cta-label {
+  font-family: var(--font-condensed);
+  font-weight: 500;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  color: #E2B370;
+  margin-bottom: 1.1rem;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  padding: 0.95rem 1.15rem;
+  background-color: transparent;
+  border: 1px solid rgba(250, 243, 234, 0.16);
+  border-radius: 2px;
+  transition: background-color 0.24s var(--ease), border-color 0.24s var(--ease), transform 0.24s var(--ease);
+}
+
+.social-card:hover {
+  background-color: rgba(250, 243, 234, 0.05);
+  border-color: rgba(226, 179, 112, 0.6);
+  transform: translateY(-1px);
+}
+
+.social-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 2px;
+  border: 1px solid rgba(250, 243, 234, 0.2);
+  background-color: rgba(250, 243, 234, 0.03);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: rgba(250, 243, 234, 0.88);
+  transition: border-color 0.24s ease, color 0.24s ease, background-color 0.24s ease;
+}
+
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.social-card:hover .social-icon {
+  border-color: rgba(226, 179, 112, 0.65);
+  background-color: rgba(226, 179, 112, 0.12);
+  color: #E2B370;
+}
+
+.social-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.social-text strong {
+  font-family: var(--font-condensed);
+  font-weight: 600;
+  font-size: 0.96rem;
+  letter-spacing: -0.01em;
+  text-transform: lowercase;
+  color: var(--cream);
+}
+
+.social-text span {
+  font-weight: 300;
+  font-size: 0.84rem;
+  color: rgba(250, 243, 234, 0.65);
+}
+
+.social-ext {
+  margin-left: auto;
+  font-size: 0.95rem;
+  color: rgba(250, 243, 234, 0.35);
+  transition: transform 0.22s var(--ease), color 0.22s ease;
+}
+
+.social-card:hover .social-ext {
+  color: #E2B370;
+  transform: translate(2px, -2px);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 1.75rem;
+  font-family: var(--font-condensed);
+  font-weight: 300;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+  color: rgba(250, 243, 234, 0.58);
+}
+
+/* =========================================================
+   BOTÓN FLOTANTE DE WHATSAPP
+   ========================================================= */
+
+.wa-float {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.35rem;
+  z-index: 90;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: var(--wa);
+  color: #07190D;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  transition: transform 0.22s var(--ease), background-color 0.22s ease;
+}
+
+.wa-float svg {
+  width: 26px;
+  height: 26px;
+}
+
+.wa-float:hover {
+  transform: scale(1.07);
+  background-color: #2BE06E;
+}
+
+/* =========================================================
+   LIGHTBOX
+   ========================================================= */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background-color: rgba(10, 12, 14, 0.94);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.lightbox.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.6rem;
+  background: none;
+  border: none;
+  color: var(--cream);
+  font-size: 2.4rem;
+  cursor: pointer;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  border: 1px solid rgba(250, 243, 234, 0.35);
+  background-color: rgba(11, 15, 18, 0.65);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.lightbox-nav svg {
+  width: 24px;
+  height: 24px;
+}
+
+.lightbox-nav:hover {
+  background-color: var(--cream);
+  color: var(--ink);
+  border-color: var(--cream);
+}
+
+.lightbox-prev {
+  left: 1.5rem;
+}
+
+.lightbox-next {
+  right: 1.5rem;
+}
+
+.lightbox-figure {
+  max-width: min(92vw, 900px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.lightbox-figure img {
+  max-height: 78vh;
+  width: auto;
+}
+
+.lightbox-figure figcaption {
+  font-family: var(--font-condensed);
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  font-size: 0.88rem;
+  color: rgba(250, 243, 234, 0.78);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 980px) {
+  .options-layout {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+
+  .split-band {
+    grid-template-columns: 1fr;
+  }
+
+  .split-media {
+    min-height: 360px;
+  }
+
+  .split-reverse .split-media {
+    order: -1;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    padding: 1rem 1.25rem;
+  }
+
+  .topbar.scrolled {
+    padding: 0.8rem 1.25rem;
+  }
+
+  .topbar-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .container {
+    width: calc(100% - 2rem);
+  }
+
+  .cream-band {
+    padding: 4.5rem 0;
+  }
+
+  .trio-strip {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin-bottom: 4rem;
+  }
+
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gal-tile {
+    flex: 0 0 82%;
+  }
+
+  .social-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-prev {
+    left: 0.65rem;
+  }
+
+  .lightbox-next {
+    right: 0.65rem;
+  }
+
+  .hero-cta-row {
+    width: 100%;
+  }
+
+  .hero-cta-row .btn-editorial {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
