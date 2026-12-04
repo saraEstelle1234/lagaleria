@@ -1172,62 +1172,63 @@ a {
     width: calc(100% - 2rem);
   }
 
-  /* Portada más compacta y con aire en celu */
+  /* Portada ocupa siempre el 100% de la altura del celu */
   .hero {
-    min-height: 92svh;
-    padding: 5.2rem 1.25rem 2.5rem;
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding: 5.5rem 1.25rem 3rem;
   }
 
   .hero-kicker {
-    font-size: 0.86rem;
-    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    margin-bottom: 1.15rem;
   }
 
   .hero-logo-wrap {
-    width: 88%;
-    margin-bottom: 1.25rem;
+    width: 90%;
+    margin-bottom: 1.4rem;
   }
 
   .hero-cta-row {
     width: 100%;
-    max-width: 310px;
-    gap: 0.6rem;
-    margin-bottom: 1.4rem;
+    max-width: 320px;
+    gap: 0.7rem;
+    margin-bottom: 1.65rem;
   }
 
   .hero-cta-row .btn-editorial {
     width: 100%;
-    padding: 0.72rem 1.2rem;
-    font-size: 0.88rem;
+    padding: 0.8rem 1.25rem;
+    font-size: 1.05rem;
   }
 
   .hero-meta {
-    font-size: 0.8rem;
-    gap: 0.3rem 0.5rem;
+    font-size: 0.98rem;
+    gap: 0.35rem 0.55rem;
     line-height: 1.45;
   }
 
   /* Escala tipográfica y aire general en celu */
   .display-xl {
-    font-size: 2rem;
+    font-size: 2.1rem;
   }
 
   .display-lg {
-    font-size: 1.7rem;
+    font-size: 1.78rem;
   }
 
   .display-md {
-    font-size: 1.5rem;
+    font-size: 1.58rem;
   }
 
   .micro-label {
-    font-size: 0.82rem;
-    margin-bottom: 0.5rem;
+    font-size: 0.89rem;
+    margin-bottom: 0.55rem;
   }
 
   .btn-editorial {
-    padding: 0.74rem 1.35rem;
-    font-size: 0.88rem;
+    padding: 0.78rem 1.4rem;
+    font-size: 0.95rem;
   }
 
   .cream-band {
@@ -1239,7 +1240,7 @@ a {
   }
 
   .condensed-sub {
-    font-size: 0.98rem;
+    font-size: 1.05rem;
     margin-top: 0.85rem;
   }
 
@@ -1250,7 +1251,7 @@ a {
   }
 
   .options-note {
-    font-size: 0.95rem;
+    font-size: 1.02rem;
     margin: 0.85rem 0 1.25rem;
   }
 
@@ -1265,11 +1266,11 @@ a {
   }
 
   .option-card h3 {
-    font-size: 1.08rem;
+    font-size: 1.15rem;
   }
 
   .option-card p {
-    font-size: 0.94rem;
+    font-size: 1.01rem;
   }
 
   .split-band {
@@ -1285,7 +1286,7 @@ a {
   }
 
   .split-inner p {
-    font-size: 0.98rem;
+    font-size: 1.05rem;
     margin-top: 0.85rem;
   }
 
@@ -1303,11 +1304,11 @@ a {
   }
 
   .detail-list span {
-    font-size: 0.8rem;
+    font-size: 0.87rem;
   }
 
   .detail-list strong {
-    font-size: 0.95rem;
+    font-size: 1.02rem;
   }
 
   .interlude-band {
@@ -1316,7 +1317,7 @@ a {
   }
 
   .interlude-content p {
-    font-size: 0.98rem;
+    font-size: 1.05rem;
   }
 
   .gallery-band {
@@ -1353,16 +1354,16 @@ a {
   }
 
   .review-author {
-    font-size: 1.12rem;
+    font-size: 1.19rem;
   }
 
   .review-kicker {
-    font-size: 0.84rem;
+    font-size: 0.91rem;
     margin-bottom: 0.65rem;
   }
 
   .review-quote {
-    font-size: 0.95rem;
+    font-size: 1.02rem;
   }
 
   .site-footer {
@@ -1375,15 +1376,15 @@ a {
   }
 
   .footer-wordmark {
-    font-size: 1.55rem;
+    font-size: 1.62rem;
   }
 
   .footer-brand-col p {
-    font-size: 0.94rem;
+    font-size: 1.01rem;
   }
 
   .footer-cta-label {
-    font-size: 0.88rem;
+    font-size: 0.95rem;
     margin-bottom: 0.85rem;
   }
 
@@ -1402,15 +1403,15 @@ a {
   }
 
   .social-text strong {
-    font-size: 0.9rem;
+    font-size: 0.97rem;
   }
 
   .social-text span {
-    font-size: 0.86rem;
+    font-size: 0.93rem;
   }
 
   .footer-bottom {
-    font-size: 0.82rem;
+    font-size: 0.89rem;
     padding-top: 1.25rem;
   }
 
