@@ -1147,11 +1147,15 @@ a {
 
 @media (max-width: 760px) {
   .topbar {
-    padding: 1rem 1.25rem;
+    padding: 0.85rem 1.1rem;
   }
 
   .topbar.scrolled {
-    padding: 0.8rem 1.25rem;
+    padding: 0.7rem 1.1rem;
+  }
+
+  .topbar-brand {
+    font-size: 1rem;
   }
 
   .topbar-nav {
@@ -1160,32 +1164,266 @@ a {
 
   .menu-toggle {
     display: inline-flex;
+    width: 38px;
+    height: 32px;
   }
 
   .container {
     width: calc(100% - 2rem);
   }
 
+  /* Portada más compacta y con aire en celu */
+  .hero {
+    min-height: 92svh;
+    padding: 5.2rem 1.25rem 2.5rem;
+  }
+
+  .hero-kicker {
+    font-size: 0.86rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-logo-wrap {
+    width: 88%;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-cta-row {
+    width: 100%;
+    max-width: 310px;
+    gap: 0.6rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-cta-row .btn-editorial {
+    width: 100%;
+    padding: 0.72rem 1.2rem;
+    font-size: 0.88rem;
+  }
+
+  .hero-meta {
+    font-size: 0.8rem;
+    gap: 0.3rem 0.5rem;
+    line-height: 1.45;
+  }
+
+  /* Escala tipográfica y aire general en celu */
+  .display-xl {
+    font-size: 2rem;
+  }
+
+  .display-lg {
+    font-size: 1.7rem;
+  }
+
+  .display-md {
+    font-size: 1.5rem;
+  }
+
+  .micro-label {
+    font-size: 0.82rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .btn-editorial {
+    padding: 0.74rem 1.35rem;
+    font-size: 0.88rem;
+  }
+
   .cream-band {
-    padding: 4.5rem 0;
+    padding: 3.2rem 0;
+  }
+
+  .editorial-center-head {
+    margin-bottom: 2rem;
+  }
+
+  .condensed-sub {
+    font-size: 0.98rem;
+    margin-top: 0.85rem;
   }
 
   .trio-strip {
     grid-template-columns: 1fr;
-    gap: 0.9rem;
-    margin-bottom: 4rem;
+    gap: 0.75rem;
+    margin-bottom: 2.75rem;
+  }
+
+  .options-note {
+    font-size: 0.95rem;
+    margin: 0.85rem 0 1.25rem;
   }
 
   .options-grid {
     grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .option-card {
+    padding: 1.2rem 1.15rem;
+    gap: 0.45rem;
+  }
+
+  .option-card h3 {
+    font-size: 1.08rem;
+  }
+
+  .option-card p {
+    font-size: 0.94rem;
+  }
+
+  .split-band {
+    min-height: auto;
+  }
+
+  .split-media {
+    min-height: 260px;
+  }
+
+  .split-content {
+    padding: 2.75rem 1.25rem;
+  }
+
+  .split-inner p {
+    font-size: 0.98rem;
+    margin-top: 0.85rem;
+  }
+
+  .split-inner .btn-editorial {
+    margin-top: 1.35rem;
+  }
+
+  .detail-list {
+    margin-top: 1.25rem;
+    gap: 0.8rem;
+  }
+
+  .detail-list li {
+    padding-bottom: 0.65rem;
+  }
+
+  .detail-list span {
+    font-size: 0.8rem;
+  }
+
+  .detail-list strong {
+    font-size: 0.95rem;
+  }
+
+  .interlude-band {
+    min-height: 340px;
+    padding: 2.75rem 1.25rem;
+  }
+
+  .interlude-content p {
+    font-size: 0.98rem;
+  }
+
+  .gallery-band {
+    padding: 3.2rem 0;
+  }
+
+  .gallery-head {
+    margin-bottom: 1.5rem;
+  }
+
+  .gal-arrow {
+    width: 40px;
+    height: 40px;
   }
 
   .gal-tile {
-    flex: 0 0 82%;
+    flex: 0 0 74%;
+  }
+
+  .reviews-band {
+    padding: 3.2rem 0;
+  }
+
+  .reviews-top {
+    margin-bottom: 1.75rem;
+  }
+
+  .reviews-grid {
+    gap: 1.5rem;
+  }
+
+  .review-col {
+    padding-top: 1.1rem;
+  }
+
+  .review-author {
+    font-size: 1.12rem;
+  }
+
+  .review-kicker {
+    font-size: 0.84rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .review-quote {
+    font-size: 0.95rem;
+  }
+
+  .site-footer {
+    padding: 3rem 0 1.8rem;
+  }
+
+  .footer-top {
+    gap: 1.75rem;
+    padding-bottom: 2rem;
+  }
+
+  .footer-wordmark {
+    font-size: 1.55rem;
+  }
+
+  .footer-brand-col p {
+    font-size: 0.94rem;
+  }
+
+  .footer-cta-label {
+    font-size: 0.88rem;
+    margin-bottom: 0.85rem;
   }
 
   .social-grid {
     grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .social-card {
+    padding: 0.78rem 0.95rem;
+  }
+
+  .social-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .social-text strong {
+    font-size: 0.9rem;
+  }
+
+  .social-text span {
+    font-size: 0.86rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.82rem;
+    padding-top: 1.25rem;
+  }
+
+  .wa-float {
+    width: 48px;
+    height: 48px;
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .wa-float svg {
+    width: 23px;
+    height: 23px;
   }
 
   .lightbox-nav {
@@ -1199,66 +1437,6 @@ a {
 
   .lightbox-next {
     right: 0.65rem;
-  }
-
-  .hero-kicker {
-    font-size: 1.1rem;
-  }
-
-  .hero-meta {
-    font-size: 1rem;
-  }
-
-  .condensed-sub {
-    font-size: 1.2rem;
-  }
-
-  .options-note {
-    font-size: 1.1rem;
-  }
-
-  .option-card p {
-    font-size: 1.06rem;
-  }
-
-  .split-inner p {
-    font-size: 1.14rem;
-  }
-
-  .detail-list strong {
-    font-size: 1.08rem;
-  }
-
-  .interlude-content p {
-    font-size: 1.2rem;
-  }
-
-  .review-quote {
-    font-size: 1.08rem;
-  }
-
-  .review-kicker {
-    font-size: 0.94rem;
-  }
-
-  .footer-brand-col p {
-    font-size: 1.05rem;
-  }
-
-  .social-text span {
-    font-size: 0.95rem;
-  }
-
-  .footer-bottom {
-    font-size: 0.92rem;
-  }
-
-  .hero-cta-row {
-    width: 100%;
-  }
-
-  .hero-cta-row .btn-editorial {
-    width: 100%;
   }
 }
 
