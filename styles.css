@@ -1201,6 +1201,58 @@ a {
     right: 0.65rem;
   }
 
+  .hero-kicker {
+    font-size: 1.1rem;
+  }
+
+  .hero-meta {
+    font-size: 1rem;
+  }
+
+  .condensed-sub {
+    font-size: 1.2rem;
+  }
+
+  .options-note {
+    font-size: 1.1rem;
+  }
+
+  .option-card p {
+    font-size: 1.06rem;
+  }
+
+  .split-inner p {
+    font-size: 1.14rem;
+  }
+
+  .detail-list strong {
+    font-size: 1.08rem;
+  }
+
+  .interlude-content p {
+    font-size: 1.2rem;
+  }
+
+  .review-quote {
+    font-size: 1.08rem;
+  }
+
+  .review-kicker {
+    font-size: 0.94rem;
+  }
+
+  .footer-brand-col p {
+    font-size: 1.05rem;
+  }
+
+  .social-text span {
+    font-size: 0.95rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.92rem;
+  }
+
   .hero-cta-row {
     width: 100%;
   }
